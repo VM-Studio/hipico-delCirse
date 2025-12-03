@@ -48,7 +48,7 @@ export default function Home() {
                   <img 
                     src="/heromini.png" 
                     alt="Mini hero" 
-                    className="w-32 h-32 object-cover rounded-lg"
+                    className="w-32 h-32 object-contain rounded-lg"
                     style={{
                       animation: 'flip-page 4s ease-in-out infinite',
                       transformStyle: 'preserve-3d'
