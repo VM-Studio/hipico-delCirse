@@ -1,36 +1,104 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🐴 Hípico Del Cirsee - Website Oficial
 
-## Getting Started
+Sitio web elegante y moderno para el centro ecuestre boutique **Hípico Del Cirsee**.
 
-First, run the development server:
+## 🎯 Estado del Proyecto
+
+✅ **100% FUNCIONAL** - Listo para agregar imágenes y lanzar
+
+## 🚀 Inicio Rápido
 
 ```bash
+# Instalar dependencias
+npm install
+
+# Ejecutar servidor de desarrollo
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Abrir en navegador
+http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📚 Documentación Completa
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **[INSTRUCCIONES.md](./INSTRUCCIONES.md)** - Guía técnica completa del proyecto
+- **[RESUMEN-COMPLETO.md](./RESUMEN-COMPLETO.md)** - Resumen ejecutivo de todo lo implementado
+- **[GUIA-IMAGENES.md](./GUIA-IMAGENES.md)** - Mapa detallado de las 29 imágenes necesarias
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📄 Páginas Implementadas
 
-## Learn More
+1. **Inicio (/)** - Hero dividido, sobre el hípico, pilares, destacados
+2. **Concursos (/concursos)** - Calendario, filtros, tarjetas de eventos
+3. **Clases (/clases)** - Tipos de clases, metodología, seguridad
+4. **Instalaciones (/instalaciones)** - Pistas, boxes, club house, servicios
+5. **Contacto (/contacto)** - Formulario completo, datos directos
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Sistema de Diseño
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Estilo Ralph Lauren**: Elegante, tradicional y moderno
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Colores**: Azul oscuro (#002147), Crema (#F5F1E8), Plateado (#C0C0C0)
+- **Tipografías**: Playfair Display (serif) + Inter (sans-serif)
+- **Componentes**: Tarjetas modernas, bordes plateados, hover effects suaves
 
-## Deploy on Vercel
+## 📸 Próximo Paso: Agregar Imágenes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Se necesitan **29 imágenes** para completar el sitio:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Lee **[GUIA-IMAGENES.md](./GUIA-IMAGENES.md)** para ver el mapa completo
+2. Coloca tus fotos en `/public/images/`
+3. Reemplaza los placeholders (emojis) en el código
+
+## 🛠️ Comandos
+
+```bash
+npm run dev      # Desarrollo
+npm run build    # Compilar producción
+npm run start    # Servidor producción
+npm run lint     # Verificar código
+```
+
+## 📞 Personalización
+
+### Cambiar datos de contacto
+Buscar y reemplazar en todos los archivos:
+- `+54 9 11 1234-5678` → Tu teléfono
+- `info@hipicodelcirsee.com` → Tu email
+- `Ruta Provincial 23, Km 15` → Tu dirección
+
+### Cambiar colores
+Editar `src/app/globals.css`:
+```css
+:root {
+  --color-navy: #002147;
+  --color-cream: #F5F1E8;
+  --color-silver: #C0C0C0;
+}
+```
+
+## 🏗️ Tecnologías
+
+- **Next.js 15** - Framework React
+- **TypeScript** - Tipado estático
+- **Tailwind CSS** - Estilos
+- **Next Font** - Optimización de fuentes
+
+## 📱 Responsive
+
+✅ Mobile, tablet y desktop completamente funcionales
+
+## ✨ Características
+
+- Navbar fija con scroll effect
+- Footer con 3 columnas
+- Formulario de contacto funcional
+- Sistema de filtros en Concursos
+- Componentes reutilizables
+- Animaciones suaves
+- SEO optimizado
+
+---
+
+**Desarrollado con 🐴 y ❤️ para Hípico Del Cirsee**
+
+This is a [Next.js](https://nextjs.org) project.
